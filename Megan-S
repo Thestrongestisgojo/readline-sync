@@ -1,0 +1,30 @@
+// Import the readline-sync module
+const readline = require('readline-sync');
+
+// 1. Prompt the user for their name and greet them
+let userName = readline.question("What's your name? ");
+console.log(`Hello, ${userName}! Welcome to the Values, Data Types, and Operations quiz.\n`);
+
+// 2. Ask 5 quiz questions and store answers
+// Question 1 (string)
+let answer1 = readline.question("1) What data type is used to represent true or false values in JavaScript? ");
+
+// Question 2 (string)
+let answer2 = readline.question("2) What is the result of '5' + 3 in JavaScript? ");
+
+// Question 3 (number)
+let answer3 = Number(readline.question("3) Enter the number that represents the total days in a week: "));
+
+// Question 4 (string)
+let answer4 = readline.question("4) What operator is used to check equality in JavaScript? ");
+
+// Question 5 (string)
+let answer5 = readline.question("5) Name the primitive data type used for textual data: ");
+
+// 3. Print the user's answers back
+console.log("\nThank you for completing the quiz! Here are your answers:");
+console.log(`1) ${answer1}`);
+console.log(`2) ${answer2}`);
+console.log(`3) ${answer3}`);
+console.log(`4) ${answer4}`);
+console.log(`5) ${answer5}`);
